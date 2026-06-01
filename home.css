@@ -1,0 +1,30 @@
+/* BODY */
+
+body{
+    background-color: #f5f5f5;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* LOGO */
+
+.logo img{
+    width: 250px;
+}
+
+
+/* TÍTULO */
+
+.titulo{
+    margin-top: 20px;
+    font-size: 45px;
+    font-weight: bold;
+}
+
+
+/* SUBTÍTULO */
+
+.subtitulo{
+    color: #555;
+    margin-top: 10px;
+}
